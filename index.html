@@ -1,0 +1,11 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실시간 주식 뉴스/시세</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div><b>📈 실시간 주식 앱</b><small id="status">연결 확인 중...</small></div><button onclick="refreshAll()">새로고침</button></header>
+<nav><button class="on" data-tab="news">뉴스</button><button data-tab="kr">국내주식</button><button data-tab="us">해외주식</button><button data-tab="coin">코인</button><button data-tab="etf">ETF</button></nav>
+<section id="ticker" class="ticker">상단 시세 준비중...</section>
+<main>
+<section id="news" class="panel on"><h2>주식 뉴스</h2><div id="newsList" class="list"></div></section>
+<section id="kr" class="panel"><h2>국내주식 찾기</h2><div class="searchBox"><input id="krSearchInput" placeholder="종목명 또는 코드 입력 예: 삼성전자, 005930"><button id="krSearchBtn" type="button">검색</button></div><div class="hint">검색 결과는 네이버증권 기준으로 연결됩니다. 종목을 누르면 네이버증권 상세창으로 이동합니다.</div><div id="krSearchList" class="list mini"></div><h3>주요 국내주식</h3><div id="krList" class="list"></div></section>
+<section id="us" class="panel"><h2>해외주식 실시간 시세</h2><div id="usList" class="list"></div></section>
+<section id="coin" class="panel"><h2>코인 실시간 시세</h2><div id="coinList" class="list"></div></section>
+<section id="etf" class="panel"><h2>ETF 실시간 시세</h2><div id="etfList" class="list"></div></section>
+</main><script src="app.js"></script></body></html>

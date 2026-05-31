@@ -1,0 +1,9 @@
+{
+  "name": "stock-news-app-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Korean stock news and price app for Vercel",
+  "scripts": {
+    "start": "vercel dev"
+  }
+}
